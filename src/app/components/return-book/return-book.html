@@ -1,0 +1,12 @@
+<h2>Return Book</h2>
+
+<mat-form-field appearance="outline">
+  <mat-label>Book ID</mat-label>
+  <input matInput type="number" [(ngModel)]="bookId">
+</mat-form-field>
+
+<br /><br />
+
+<button mat-raised-button color="accent" (click)="returnBook()">
+  Return
+</button>

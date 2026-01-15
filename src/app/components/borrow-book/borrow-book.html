@@ -1,0 +1,14 @@
+<h2>Borrow Book</h2>
+
+<form [formGroup]="form" (ngSubmit)="borrow()">
+  <mat-form-field appearance="outline">
+    <mat-label>Book ID</mat-label>
+    <input matInput type="number" formControlName="bookId">
+  </mat-form-field>
+
+  <br /><br />
+
+  <button mat-raised-button color="primary" type="submit">
+    Borrow
+  </button>
+</form>

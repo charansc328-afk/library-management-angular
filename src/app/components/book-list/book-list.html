@@ -1,0 +1,9 @@
+<mat-card *ngFor="let book of books" style="margin-bottom:10px">
+  <h3>{{ book.title }}</h3>
+  <p>Author: {{ book.author }}</p>
+  <p>Status: {{ book.available ? 'Available' : 'Borrowed' }}</p>
+
+  <button mat-button color="accent" [routerLink]="['/books', book.id]">
+    View Details
+  </button>
+</mat-card>
